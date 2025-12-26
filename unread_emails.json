@@ -1,0 +1,417 @@
+[
+  {
+    "id": "19b5231a0cb17589",
+    "id_area": 1,
+    "from": "pablo pelissier <animavlue@gmail.com>",
+    "from_name": "pablo pelissier",
+    "from_email": "animavlue@gmail.com",
+    "cc": "",
+    "subject": "prueba agente correo",
+    "date": "2025-12-24",
+    "labels": [
+      "UNREAD",
+      "cliente",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "wenaaaa\r\n",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19b4c9a2e4483075",
+    "id_area": 1,
+    "from": "\"Prevencion .\" <cpena@grupohb.cl>",
+    "from_name": "Prevencion .",
+    "from_email": "cpena@grupohb.cl",
+    "cc": "administracion@grupohb.cl, leandro estay <lestay@rld.cl>, Rogelio Alvarez <ralvarez@homepymes.cl>",
+    "subject": "Re: Entrega de nuevas funcionalidades \u2013 Plataforma GDE",
+    "date": "2025-12-23",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "Buenas tardes Matias,\r\n\r\nMuchas gracias por la informaci\u00f3n y el detalle de las nuevas\r\nfuncionalidades incorporadas a la plataforma.\r\n\r\nSaludos cordiales.\r\n\r\nEl mar, 23 dic 2025 a la(s) 3:41\u202fp.m., Matias Ya\u00f1ez (myanez@rld.cl)\r\nescribi\u00f3:\r\n\r\n> Hola, buenas tardes.\r\n> Espero que este correo les encuentre bien.\r\n>\r\n> Por medio del presente, hago entrega de las nuevas funcionalidades\r\n> incorporadas a la plataforma, las cuales detallo a continuaci\u00f3n:\r\n>\r\n> *1) Activaci\u00f3n y finiquito masivo de personal*\r\n> (Link: https://gestion.rld.cl/activo_personal.php)\r\n>\r\n>\r\n> M\u00f3dulo desarrollado con el objetivo de agilizar la labor administrativa\r\n> dentro de la plataforma.\r\n>\r\n> *2) Perfil del trabajador*\r\n>\r\n>\r\n> Desde el perfil del trabajador ahora es posible solicitar vacaciones y\r\n> d\u00edas administrativos, adem\u00e1s de revisar el saldo de vacaciones disponible.\r\n> Con esta implementaci\u00f3n, el perfil del trabajador queda completo, por lo\r\n> que cualquier modificaci\u00f3n futura corresponder\u00e1 \u00fanicamente a\r\n> actualizaciones de informaci\u00f3n.\r\n>\r\n> *3) Asignaci\u00f3n documental en el perfil del trabajador*\r\n> (Link: https://gestion.rld.cl/documetos_perfil_trabajador.php)\r\n>\r\n>\r\n> M\u00f3dulo que permite parametrizar los documentos a los que el personal puede\r\n> acceder desde su perfil.\r\n>\r\n> *4) Libro de remuneraciones (formato Previred)*\r\n> (Link: https://gestion.rld.cl/formartoPreLiquidaciones_preliq.php)\r\n>\r\n>\r\n> Se complet\u00f3 el formato del documento requerido por Previred (CSV y TXT).\r\n> Solo resta realizar la validaci\u00f3n comparativa con documentos generados\r\n> directamente desde Previred.\r\n>\r\n> *5) Registro de personal con OCR*\r\n> (Link: https://gestion.rld.cl/personal_ocr.php)\r\n>\r\n>\r\n> Actualmente se est\u00e1 experimentando con el uso de tecnolog\u00eda OCR (Optical\r\n> Character Recognition) durante el registro de trabajadores.\r\n> Este proceso consiste en capturar una fotograf\u00eda de la c\u00e9dula de identidad\r\n> para autocompletar, cuando sea posible, los campos disponibles del\r\n> documento (nombre, fecha de nacimiento, sexo y RUT).\r\n>\r\n> Quedo atento ante cualquier observaci\u00f3n o consulta.\r\n>\r\n> Saludos cordiales.\r\n>\r\n>\r\n",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19b4c8411c5c043a",
+    "id_area": 1,
+    "from": "\"Matias Ya\u00f1ez\" <myanez@rld.cl>",
+    "from_name": "Matias Ya\u00f1ez",
+    "from_email": "myanez@rld.cl",
+    "cc": "",
+    "subject": "Entrega de nuevas funcionalidades \u2013 Plataforma GDE",
+    "date": "2025-12-23",
+    "labels": [
+      "UNREAD",
+      "SENT"
+    ],
+    "body": "Hola, buenas tardes.\r\nEspero que este correo les encuentre bien.\r\n\r\nPor medio del presente, hago entrega de las nuevas funcionalidades\r\nincorporadas a la plataforma, las cuales detallo a continuaci\u00f3n:\r\n\r\n*1) Activaci\u00f3n y finiquito masivo de personal*\r\n(Link: https://gestion.rld.cl/activo_personal.php)\r\n\r\n\r\nM\u00f3dulo desarrollado con el objetivo de agilizar la labor administrativa\r\ndentro de la plataforma.\r\n\r\n*2) Perfil del trabajador*\r\n\r\n\r\nDesde el perfil del trabajador ahora es posible solicitar vacaciones y d\u00edas\r\nadministrativos, adem\u00e1s de revisar el saldo de vacaciones disponible.\r\nCon esta implementaci\u00f3n, el perfil del trabajador queda completo, por lo\r\nque cualquier modificaci\u00f3n futura corresponder\u00e1 \u00fanicamente a\r\nactualizaciones de informaci\u00f3n.\r\n\r\n*3) Asignaci\u00f3n documental en el perfil del trabajador*\r\n(Link: https://gestion.rld.cl/documetos_perfil_trabajador.php)\r\n\r\n\r\nM\u00f3dulo que permite parametrizar los documentos a los que el personal puede\r\nacceder desde su perfil.\r\n\r\n*4) Libro de remuneraciones (formato Previred)*\r\n(Link: https://gestion.rld.cl/formartoPreLiquidaciones_preliq.php)\r\n\r\n\r\nSe complet\u00f3 el formato del documento requerido por Previred (CSV y TXT).\r\nSolo resta realizar la validaci\u00f3n comparativa con documentos generados\r\ndirectamente desde Previred.\r\n\r\n*5) Registro de personal con OCR*\r\n(Link: https://gestion.rld.cl/personal_ocr.php)\r\n\r\n\r\nActualmente se est\u00e1 experimentando con el uso de tecnolog\u00eda OCR (Optical\r\nCharacter Recognition) durante el registro de trabajadores.\r\nEste proceso consiste en capturar una fotograf\u00eda de la c\u00e9dula de identidad\r\npara autocompletar, cuando sea posible, los campos disponibles del\r\ndocumento (nombre, fecha de nacimiento, sexo y RUT).\r\n\r\nQuedo atento ante cualquier observaci\u00f3n o consulta.\r\n\r\nSaludos cordiales.\r\n",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19b47b1e4e681cbb",
+    "id_area": 1,
+    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
+    "from_name": "Notificaciones Gestion digital",
+    "from_email": "gestiondigital@rld-notificaciones.cl",
+    "cc": "",
+    "subject": "Asignacion vehicular - Personal",
+    "date": "2025-12-22",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19b47b1c0358863f",
+    "id_area": 1,
+    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
+    "from_name": "Notificaciones Gestion digital",
+    "from_email": "gestiondigital@rld-notificaciones.cl",
+    "cc": "",
+    "subject": "Asignacion vehicular - Personal",
+    "date": "2025-12-22",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19b47b1872b29a30",
+    "id_area": 1,
+    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
+    "from_name": "Notificaciones Gestion digital",
+    "from_email": "gestiondigital@rld-notificaciones.cl",
+    "cc": "",
+    "subject": "Asignacion vehicular - Personal",
+    "date": "2025-12-22",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19b47b162987bcf9",
+    "id_area": 1,
+    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
+    "from_name": "Notificaciones Gestion digital",
+    "from_email": "gestiondigital@rld-notificaciones.cl",
+    "cc": "",
+    "subject": "Asignacion vehicular - Personal",
+    "date": "2025-12-22",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19b47b1291914942",
+    "id_area": 1,
+    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
+    "from_name": "Notificaciones Gestion digital",
+    "from_email": "gestiondigital@rld-notificaciones.cl",
+    "cc": "",
+    "subject": "Asignacion vehicular - Personal",
+    "date": "2025-12-22",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19b46421ed0cddea",
+    "id_area": 1,
+    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
+    "from_name": "Notificaciones Gestion digital",
+    "from_email": "gestiondigital@rld-notificaciones.cl",
+    "cc": "",
+    "subject": "Asignacion vehicular - Personal",
+    "date": "2025-12-22",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19b4640cbe040bb7",
+    "id_area": 1,
+    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
+    "from_name": "Notificaciones Gestion digital",
+    "from_email": "gestiondigital@rld-notificaciones.cl",
+    "cc": "",
+    "subject": "Asignacion vehicular - Personal",
+    "date": "2025-12-22",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19b46407b9025536",
+    "id_area": 1,
+    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
+    "from_name": "Notificaciones Gestion digital",
+    "from_email": "gestiondigital@rld-notificaciones.cl",
+    "cc": "",
+    "subject": "Asignacion vehicular - Personal",
+    "date": "2025-12-22",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19b46406a3b47674",
+    "id_area": 1,
+    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
+    "from_name": "Notificaciones Gestion digital",
+    "from_email": "gestiondigital@rld-notificaciones.cl",
+    "cc": "",
+    "subject": "Asignacion vehicular - Personal",
+    "date": "2025-12-22",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19b464014643ba17",
+    "id_area": 1,
+    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
+    "from_name": "Notificaciones Gestion digital",
+    "from_email": "gestiondigital@rld-notificaciones.cl",
+    "cc": "",
+    "subject": "Asignacion vehicular - Personal",
+    "date": "2025-12-22",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19b46400a5f31b0e",
+    "id_area": 1,
+    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
+    "from_name": "Notificaciones Gestion digital",
+    "from_email": "gestiondigital@rld-notificaciones.cl",
+    "cc": "",
+    "subject": "Asignacion vehicular - Personal",
+    "date": "2025-12-22",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19b463fad077ce6f",
+    "id_area": 1,
+    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
+    "from_name": "Notificaciones Gestion digital",
+    "from_email": "gestiondigital@rld-notificaciones.cl",
+    "cc": "",
+    "subject": "Asignacion vehicular - Personal",
+    "date": "2025-12-22",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19b38244b258b67c",
+    "id_area": 1,
+    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
+    "from_name": "Notificaciones Gestion digital",
+    "from_email": "gestiondigital@rld-notificaciones.cl",
+    "cc": "",
+    "subject": "Firma de Re induccion",
+    "date": "2025-12-19",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19b2c64df0140cd5",
+    "id_area": 1,
+    "from": "Recursos Humanos <Personal5@homepymes.cl>",
+    "from_name": "Recursos Humanos",
+    "from_email": "Personal5@homepymes.cl",
+    "cc": "Vanessa Sepulveda <personal@homepymes.cl>",
+    "subject": "LIQUIDACIONES DE SUELDO - NOVIEMBRE 2025",
+    "date": "2025-12-17",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "Estimado,\r\n\r\nEsperando te encuentres bien, favor subir liquidaciones de cimbra del mes\r\nde Noviembre con el siguiente nombre:\r\n\r\n\"LIQUIDACI\u00d3N NOVIEMBRE 2025\"\r\n\r\n\r\n\r\n-- \r\n----\r\n\u00a1Saludos Cordiales!\r\n",
+    "attachments": [
+      "LIQUIDACIONES DE SUELDO NOVIEMBRE - MINI BODEGAS EL SALTO.pdf",
+      "LIQUIDACIONES DE SUELDO NOVIEMBRE - PORTAL ARENAS.pdf",
+      "LIQUIDACIONES DE SUELDO NOVIEMBRE - POST VENTA.pdf",
+      "LIQUIDACIONES DE SUELDO NOVIEMBRE - ADMINISTRACION.pdf",
+      "LIQUIDACIONES DE SUELDO NOVIEMBRE - DUCTOSCOPIA.pdf",
+      "LIQUIDACIONES DE SUELDO NOVIEMBRE - PARQUE LAS NIEVES.pdf",
+      "LIQUIDACIONES DE SUELDO NOVIEMBRE - LO ERRAZURIZ.pdf",
+      "LIQUIDACIONES DE SUELDO NOVIEMBRE - ECO VALDES II.pdf",
+      "LIQUIDACIONES DE SUELDO NOVIEMBRE - CITY BOX.pdf",
+      "LIQUIDACIONES DE SUELDO NOVIEMBRE - BARLOVENTO.pdf",
+      "LIQUIDACIONES DE SUELDO NOVIEMBRE - AKI KB LAS CONDES.pdf"
+    ],
+    "saved_attachments": [
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - MINI BODEGAS EL SALTO.pdf",
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - PORTAL ARENAS.pdf",
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - POST VENTA.pdf",
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - ADMINISTRACION.pdf",
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - DUCTOSCOPIA.pdf",
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - PARQUE LAS NIEVES.pdf",
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - LO ERRAZURIZ.pdf",
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - ECO VALDES II.pdf",
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - CITY BOX.pdf",
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - BARLOVENTO.pdf",
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - AKI KB LAS CONDES.pdf"
+    ]
+  },
+  {
+    "id": "19b28478c2774290",
+    "id_area": 1,
+    "from": "leandro estay <lestay@rld.cl>",
+    "from_name": "leandro estay",
+    "from_email": "lestay@rld.cl",
+    "cc": "",
+    "subject": "Fwd: ENTREGA DE OBSERVACIONES Y DOCUMENTACI\u00d3N ASOCIADA A M\u00d3DULOS Y FORMATOS",
+    "date": "2025-12-16",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "para revisar\r\n\r\n\r\n---------- Forwarded message ---------\r\nDe: Prevencion . <cpena@grupohb.cl>\r\nDate: mar, 11 nov 2025 a las 13:08\r\nSubject: Fwd: ENTREGA DE OBSERVACIONES Y DOCUMENTACI\u00d3N ASOCIADA A M\u00d3DULOS Y\r\nFORMATOS\r\nTo: leandro estay <lestay@rld.cl>\r\n\r\n\r\nLeandro, env\u00edo lo solicitado.\r\n\r\nFlujo CPHS\r\nReporte flash ( levantamiento modulo accidentes) ( revisar para mejoras)\r\n\r\n\r\n\r\n---------- Forwarded message ---------\r\nDe: Prevencion . <cpena@grupohb.cl>\r\nDate: mi\u00e9, 9 jul 2025 a la(s) 4:11\u202fp.m.\r\nSubject: ENTREGA DE OBSERVACIONES Y DOCUMENTACI\u00d3N ASOCIADA A M\u00d3DULOS Y\r\nFORMATOS\r\nTo: Felipe Alvarez <falvarez@grupohb.cl>\r\nCc: Lisseth Vilchez <personal@homepymes.cl>, Rogelio Alvarez <\r\nralvarez@grupohb.cl>\r\n\r\n\r\nEstimado Felipe:\r\n\r\nJunto con saludar y de acuerdo a lo conversado en la reuni\u00f3n de ayer, envi\u00f3\r\na continuaci\u00f3n las siguientes observaciones y documentos:\r\n\r\n   -\r\n\r\n   Observaciones al m\u00f3dulo de accidentes.\r\n   -\r\n\r\n   Propuesta para el m\u00f3dulo de CPHS, actualizada seg\u00fan el DS N\u00b044/2024.\r\n   -\r\n\r\n   Formato de carta de amonestaci\u00f3n\r\n\r\nAdicionalmente, me encuentro trabajando en la incorporaci\u00f3n de la *tasa de\r\ninvalidez y muerte* dentro del m\u00f3dulo correspondiente, el cual ser\u00e1 enviado\r\na la brevedad.\r\n\r\nQuedo atenta a cualquier consulta o duda.\r\n-Saludos.\r\n",
+    "attachments": [
+      "PLATAFORMA COMITE PARITARIO.pdf",
+      "LEVANTAMIENTO MODULO ACCIDENTES - INTEGRAL.pdf",
+      "FORMATO AMONESTACION.docx"
+    ],
+    "saved_attachments": [
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b28478c2774290_PLATAFORMA COMITE PARITARIO.pdf",
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b28478c2774290_LEVANTAMIENTO MODULO ACCIDENTES - INTEGRAL.pdf",
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b28478c2774290_FORMATO AMONESTACION.docx"
+    ]
+  },
+  {
+    "id": "19b23a2ea0b189c4",
+    "id_area": 1,
+    "from": "\"Prevencion .\" <cpena@grupohb.cl>",
+    "from_name": "Prevencion .",
+    "from_email": "cpena@grupohb.cl",
+    "cc": "",
+    "subject": "APP GDE",
+    "date": "2025-12-15",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "Matias buenas tardes,\r\n\r\nJunto con saludar, adjunto levantamiento para app, ma\u00f1ana lo podemos\r\nrevisar en conjunto.\r\n\r\n\r\n-Saludos.\r\n",
+    "attachments": [
+      "APP GDE.ods"
+    ],
+    "saved_attachments": [
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b23a2ea0b189c4_APP GDE.ods"
+    ]
+  },
+  {
+    "id": "19b22a52169556cc",
+    "id_area": 1,
+    "from": "Intranet Homepymes <verificacion@rld.cl>",
+    "from_name": "Intranet Homepymes",
+    "from_email": "verificacion@rld.cl",
+    "cc": "",
+    "subject": "Reuni\u00f3n finalizada.",
+    "date": "2025-12-15",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "",
+    "attachments": [],
+    "saved_attachments": []
+  }
+]
