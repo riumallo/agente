@@ -1,5 +1,6 @@
 import os
 import base64
+import re
 from email.utils import parseaddr, parsedate_to_datetime
 from dotenv import load_dotenv
 
@@ -11,6 +12,53 @@ from google.auth.transport.requests import Request
 load_dotenv()
 
 SCOPES = ["https://www.googleapis.com/auth/gmail.readonly"]
+
+
+def _split_env_list(value):
+    if not value:
+        return []
+    parts = re.split(r"[;,]", value)
+    return [p.strip() for p in parts if p.strip()]
+
+
+def _default_label(token_path, index):
+    if token_path:
+        base = os.path.splitext(os.path.basename(token_path))[0]
+        if base:
+            return base
+    return f"account_{index + 1}"
+
+
+def get_account_configs():
+    token_paths = _split_env_list(os.getenv("GMAIL_TOKEN_PATHS"))
+    client_paths = _split_env_list(os.getenv("GMAIL_CLIENT_SECRET_PATHS"))
+    labels = _split_env_list(os.getenv("GMAIL_ACCOUNT_LABELS"))
+
+    if token_paths:
+        accounts = []
+        for idx, token_path in enumerate(token_paths):
+            client_path = (
+                client_paths[idx] if idx < len(client_paths) else None
+            ) or os.getenv("GMAIL_CLIENT_SECRET_PATH")
+            label = labels[idx] if idx < len(labels) else None
+            accounts.append({
+                "client_path": client_path,
+                "token_path": token_path,
+                "label": label or _default_label(token_path, idx),
+            })
+        return accounts
+
+    token_path = os.getenv("GMAIL_TOKEN_PATH")
+    client_path = os.getenv("GMAIL_CLIENT_SECRET_PATH")
+    if not token_path and not client_path:
+        return []
+
+    label = labels[0] if labels else _default_label(token_path, 0)
+    return [{
+        "client_path": client_path,
+        "token_path": token_path,
+        "label": label,
+    }]
 
 
 def _decode_base64(data):
@@ -30,16 +78,19 @@ def _format_date_ymd(value):
     return dt.date().isoformat()
 
 
-def _get_service():
+def _get_service(client_path=None, token_path=None):
     creds = None
 
-    client_path = os.getenv("GMAIL_CLIENT_SECRET_PATH")
-    token_path = os.getenv("GMAIL_TOKEN_PATH")
+    client_path = client_path or os.getenv("GMAIL_CLIENT_SECRET_PATH")
+    token_path = token_path or os.getenv("GMAIL_TOKEN_PATH")
 
     if not client_path or not os.path.exists(client_path):
-        raise FileNotFoundError("❌ No se encontró client_secret.json")
+        raise FileNotFoundError("No se encontro client_secret.json")
 
-    if token_path and os.path.exists(token_path):
+    if not token_path:
+        raise ValueError("GMAIL_TOKEN_PATH is required")
+
+    if os.path.exists(token_path):
         creds = Credentials.from_authorized_user_file(token_path, SCOPES)
 
     if not creds or not creds.valid:
@@ -49,15 +100,16 @@ def _get_service():
             flow = InstalledAppFlow.from_client_secrets_file(client_path, SCOPES)
             creds = flow.run_local_server(port=0)
 
-        os.makedirs(os.path.dirname(token_path), exist_ok=True)
+        token_dir = os.path.dirname(os.path.abspath(token_path))
+        os.makedirs(token_dir, exist_ok=True)
         with open(token_path, "w", encoding="utf-8") as f:
             f.write(creds.to_json())
 
     return build("gmail", "v1", credentials=creds)
 
 
-def list_latest_messages(max_results=5):
-    service = _get_service()
+def list_latest_messages(max_results=5, client_path=None, token_path=None):
+    service = _get_service(client_path=client_path, token_path=token_path)
     res = service.users().messages().list(
         userId="me",
         maxResults=max_results
@@ -65,8 +117,8 @@ def list_latest_messages(max_results=5):
     return res.get("messages", [])
 
 
-def list_unread_messages(max_results=20):
-    service = _get_service()
+def list_unread_messages(max_results=20, client_path=None, token_path=None):
+    service = _get_service(client_path=client_path, token_path=token_path)
     res = service.users().messages().list(
         userId="me",
         q="is:unread",
@@ -75,14 +127,20 @@ def list_unread_messages(max_results=20):
     return res.get("messages", [])
 
 
-def list_labels():
-    service = _get_service()
+def list_labels(client_path=None, token_path=None):
+    service = _get_service(client_path=client_path, token_path=token_path)
     res = service.users().labels().list(userId="me").execute()
     return {l["id"]: l["name"] for l in res.get("labels", [])}
 
 
-def download_attachments(message_id, output_dir, name_prefix=None):
-    service = _get_service()
+def download_attachments(
+    message_id,
+    output_dir,
+    name_prefix=None,
+    client_path=None,
+    token_path=None
+):
+    service = _get_service(client_path=client_path, token_path=token_path)
     msg = service.users().messages().get(
         userId="me",
         id=message_id,
@@ -133,8 +191,8 @@ def download_attachments(message_id, output_dir, name_prefix=None):
     return saved_files
 
 
-def read_message(message_id, label_map=None):
-    service = _get_service()
+def read_message(message_id, label_map=None, client_path=None, token_path=None):
+    service = _get_service(client_path=client_path, token_path=token_path)
     msg = service.users().messages().get(
         userId="me",
         id=message_id,
@@ -143,7 +201,7 @@ def read_message(message_id, label_map=None):
 
     label_ids = msg.get("labelIds", [])
     if label_map is None:
-        label_map = list_labels()
+        label_map = list_labels(client_path=client_path, token_path=token_path)
     labels = [label_map.get(label_id, label_id) for label_id in label_ids]
 
     headers = {
@@ -204,3 +262,9 @@ def read_message(message_id, label_map=None):
         "has_attachments": has_attachments,
         "attachments": attachments
     }
+
+
+def get_profile_email(client_path=None, token_path=None):
+    service = _get_service(client_path=client_path, token_path=token_path)
+    profile = service.users().getProfile(userId="me").execute()
+    return profile.get("emailAddress")

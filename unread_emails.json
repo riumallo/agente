@@ -1,379 +1,8 @@
 [
   {
-    "id": "19b5231a0cb17589",
-    "id_area": 1,
-    "from": "pablo pelissier <animavlue@gmail.com>",
-    "from_name": "pablo pelissier",
-    "from_email": "animavlue@gmail.com",
-    "cc": "",
-    "subject": "prueba agente correo",
-    "date": "2025-12-24",
-    "labels": [
-      "UNREAD",
-      "cliente",
-      "IMPORTANT",
-      "CATEGORY_PERSONAL",
-      "INBOX"
-    ],
-    "body": "wenaaaa\r\n",
-    "attachments": [],
-    "saved_attachments": []
-  },
-  {
-    "id": "19b4c9a2e4483075",
-    "id_area": 1,
-    "from": "\"Prevencion .\" <cpena@grupohb.cl>",
-    "from_name": "Prevencion .",
-    "from_email": "cpena@grupohb.cl",
-    "cc": "administracion@grupohb.cl, leandro estay <lestay@rld.cl>, Rogelio Alvarez <ralvarez@homepymes.cl>",
-    "subject": "Re: Entrega de nuevas funcionalidades \u2013 Plataforma GDE",
-    "date": "2025-12-23",
-    "labels": [
-      "UNREAD",
-      "IMPORTANT",
-      "CATEGORY_PERSONAL",
-      "INBOX"
-    ],
-    "body": "Buenas tardes Matias,\r\n\r\nMuchas gracias por la informaci\u00f3n y el detalle de las nuevas\r\nfuncionalidades incorporadas a la plataforma.\r\n\r\nSaludos cordiales.\r\n\r\nEl mar, 23 dic 2025 a la(s) 3:41\u202fp.m., Matias Ya\u00f1ez (myanez@rld.cl)\r\nescribi\u00f3:\r\n\r\n> Hola, buenas tardes.\r\n> Espero que este correo les encuentre bien.\r\n>\r\n> Por medio del presente, hago entrega de las nuevas funcionalidades\r\n> incorporadas a la plataforma, las cuales detallo a continuaci\u00f3n:\r\n>\r\n> *1) Activaci\u00f3n y finiquito masivo de personal*\r\n> (Link: https://gestion.rld.cl/activo_personal.php)\r\n>\r\n>\r\n> M\u00f3dulo desarrollado con el objetivo de agilizar la labor administrativa\r\n> dentro de la plataforma.\r\n>\r\n> *2) Perfil del trabajador*\r\n>\r\n>\r\n> Desde el perfil del trabajador ahora es posible solicitar vacaciones y\r\n> d\u00edas administrativos, adem\u00e1s de revisar el saldo de vacaciones disponible.\r\n> Con esta implementaci\u00f3n, el perfil del trabajador queda completo, por lo\r\n> que cualquier modificaci\u00f3n futura corresponder\u00e1 \u00fanicamente a\r\n> actualizaciones de informaci\u00f3n.\r\n>\r\n> *3) Asignaci\u00f3n documental en el perfil del trabajador*\r\n> (Link: https://gestion.rld.cl/documetos_perfil_trabajador.php)\r\n>\r\n>\r\n> M\u00f3dulo que permite parametrizar los documentos a los que el personal puede\r\n> acceder desde su perfil.\r\n>\r\n> *4) Libro de remuneraciones (formato Previred)*\r\n> (Link: https://gestion.rld.cl/formartoPreLiquidaciones_preliq.php)\r\n>\r\n>\r\n> Se complet\u00f3 el formato del documento requerido por Previred (CSV y TXT).\r\n> Solo resta realizar la validaci\u00f3n comparativa con documentos generados\r\n> directamente desde Previred.\r\n>\r\n> *5) Registro de personal con OCR*\r\n> (Link: https://gestion.rld.cl/personal_ocr.php)\r\n>\r\n>\r\n> Actualmente se est\u00e1 experimentando con el uso de tecnolog\u00eda OCR (Optical\r\n> Character Recognition) durante el registro de trabajadores.\r\n> Este proceso consiste en capturar una fotograf\u00eda de la c\u00e9dula de identidad\r\n> para autocompletar, cuando sea posible, los campos disponibles del\r\n> documento (nombre, fecha de nacimiento, sexo y RUT).\r\n>\r\n> Quedo atento ante cualquier observaci\u00f3n o consulta.\r\n>\r\n> Saludos cordiales.\r\n>\r\n>\r\n",
-    "attachments": [],
-    "saved_attachments": []
-  },
-  {
-    "id": "19b4c8411c5c043a",
-    "id_area": 1,
-    "from": "\"Matias Ya\u00f1ez\" <myanez@rld.cl>",
-    "from_name": "Matias Ya\u00f1ez",
-    "from_email": "myanez@rld.cl",
-    "cc": "",
-    "subject": "Entrega de nuevas funcionalidades \u2013 Plataforma GDE",
-    "date": "2025-12-23",
-    "labels": [
-      "UNREAD",
-      "SENT"
-    ],
-    "body": "Hola, buenas tardes.\r\nEspero que este correo les encuentre bien.\r\n\r\nPor medio del presente, hago entrega de las nuevas funcionalidades\r\nincorporadas a la plataforma, las cuales detallo a continuaci\u00f3n:\r\n\r\n*1) Activaci\u00f3n y finiquito masivo de personal*\r\n(Link: https://gestion.rld.cl/activo_personal.php)\r\n\r\n\r\nM\u00f3dulo desarrollado con el objetivo de agilizar la labor administrativa\r\ndentro de la plataforma.\r\n\r\n*2) Perfil del trabajador*\r\n\r\n\r\nDesde el perfil del trabajador ahora es posible solicitar vacaciones y d\u00edas\r\nadministrativos, adem\u00e1s de revisar el saldo de vacaciones disponible.\r\nCon esta implementaci\u00f3n, el perfil del trabajador queda completo, por lo\r\nque cualquier modificaci\u00f3n futura corresponder\u00e1 \u00fanicamente a\r\nactualizaciones de informaci\u00f3n.\r\n\r\n*3) Asignaci\u00f3n documental en el perfil del trabajador*\r\n(Link: https://gestion.rld.cl/documetos_perfil_trabajador.php)\r\n\r\n\r\nM\u00f3dulo que permite parametrizar los documentos a los que el personal puede\r\nacceder desde su perfil.\r\n\r\n*4) Libro de remuneraciones (formato Previred)*\r\n(Link: https://gestion.rld.cl/formartoPreLiquidaciones_preliq.php)\r\n\r\n\r\nSe complet\u00f3 el formato del documento requerido por Previred (CSV y TXT).\r\nSolo resta realizar la validaci\u00f3n comparativa con documentos generados\r\ndirectamente desde Previred.\r\n\r\n*5) Registro de personal con OCR*\r\n(Link: https://gestion.rld.cl/personal_ocr.php)\r\n\r\n\r\nActualmente se est\u00e1 experimentando con el uso de tecnolog\u00eda OCR (Optical\r\nCharacter Recognition) durante el registro de trabajadores.\r\nEste proceso consiste en capturar una fotograf\u00eda de la c\u00e9dula de identidad\r\npara autocompletar, cuando sea posible, los campos disponibles del\r\ndocumento (nombre, fecha de nacimiento, sexo y RUT).\r\n\r\nQuedo atento ante cualquier observaci\u00f3n o consulta.\r\n\r\nSaludos cordiales.\r\n",
-    "attachments": [],
-    "saved_attachments": []
-  },
-  {
-    "id": "19b47b1e4e681cbb",
-    "id_area": 1,
-    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
-    "from_name": "Notificaciones Gestion digital",
-    "from_email": "gestiondigital@rld-notificaciones.cl",
-    "cc": "",
-    "subject": "Asignacion vehicular - Personal",
-    "date": "2025-12-22",
-    "labels": [
-      "UNREAD",
-      "IMPORTANT",
-      "CATEGORY_PERSONAL",
-      "INBOX"
-    ],
-    "body": "",
-    "attachments": [],
-    "saved_attachments": []
-  },
-  {
-    "id": "19b47b1c0358863f",
-    "id_area": 1,
-    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
-    "from_name": "Notificaciones Gestion digital",
-    "from_email": "gestiondigital@rld-notificaciones.cl",
-    "cc": "",
-    "subject": "Asignacion vehicular - Personal",
-    "date": "2025-12-22",
-    "labels": [
-      "UNREAD",
-      "IMPORTANT",
-      "CATEGORY_PERSONAL",
-      "INBOX"
-    ],
-    "body": "",
-    "attachments": [],
-    "saved_attachments": []
-  },
-  {
-    "id": "19b47b1872b29a30",
-    "id_area": 1,
-    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
-    "from_name": "Notificaciones Gestion digital",
-    "from_email": "gestiondigital@rld-notificaciones.cl",
-    "cc": "",
-    "subject": "Asignacion vehicular - Personal",
-    "date": "2025-12-22",
-    "labels": [
-      "UNREAD",
-      "IMPORTANT",
-      "CATEGORY_PERSONAL",
-      "INBOX"
-    ],
-    "body": "",
-    "attachments": [],
-    "saved_attachments": []
-  },
-  {
-    "id": "19b47b162987bcf9",
-    "id_area": 1,
-    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
-    "from_name": "Notificaciones Gestion digital",
-    "from_email": "gestiondigital@rld-notificaciones.cl",
-    "cc": "",
-    "subject": "Asignacion vehicular - Personal",
-    "date": "2025-12-22",
-    "labels": [
-      "UNREAD",
-      "IMPORTANT",
-      "CATEGORY_PERSONAL",
-      "INBOX"
-    ],
-    "body": "",
-    "attachments": [],
-    "saved_attachments": []
-  },
-  {
-    "id": "19b47b1291914942",
-    "id_area": 1,
-    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
-    "from_name": "Notificaciones Gestion digital",
-    "from_email": "gestiondigital@rld-notificaciones.cl",
-    "cc": "",
-    "subject": "Asignacion vehicular - Personal",
-    "date": "2025-12-22",
-    "labels": [
-      "UNREAD",
-      "IMPORTANT",
-      "CATEGORY_PERSONAL",
-      "INBOX"
-    ],
-    "body": "",
-    "attachments": [],
-    "saved_attachments": []
-  },
-  {
-    "id": "19b46421ed0cddea",
-    "id_area": 1,
-    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
-    "from_name": "Notificaciones Gestion digital",
-    "from_email": "gestiondigital@rld-notificaciones.cl",
-    "cc": "",
-    "subject": "Asignacion vehicular - Personal",
-    "date": "2025-12-22",
-    "labels": [
-      "UNREAD",
-      "IMPORTANT",
-      "CATEGORY_PERSONAL",
-      "INBOX"
-    ],
-    "body": "",
-    "attachments": [],
-    "saved_attachments": []
-  },
-  {
-    "id": "19b4640cbe040bb7",
-    "id_area": 1,
-    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
-    "from_name": "Notificaciones Gestion digital",
-    "from_email": "gestiondigital@rld-notificaciones.cl",
-    "cc": "",
-    "subject": "Asignacion vehicular - Personal",
-    "date": "2025-12-22",
-    "labels": [
-      "UNREAD",
-      "IMPORTANT",
-      "CATEGORY_PERSONAL",
-      "INBOX"
-    ],
-    "body": "",
-    "attachments": [],
-    "saved_attachments": []
-  },
-  {
-    "id": "19b46407b9025536",
-    "id_area": 1,
-    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
-    "from_name": "Notificaciones Gestion digital",
-    "from_email": "gestiondigital@rld-notificaciones.cl",
-    "cc": "",
-    "subject": "Asignacion vehicular - Personal",
-    "date": "2025-12-22",
-    "labels": [
-      "UNREAD",
-      "IMPORTANT",
-      "CATEGORY_PERSONAL",
-      "INBOX"
-    ],
-    "body": "",
-    "attachments": [],
-    "saved_attachments": []
-  },
-  {
-    "id": "19b46406a3b47674",
-    "id_area": 1,
-    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
-    "from_name": "Notificaciones Gestion digital",
-    "from_email": "gestiondigital@rld-notificaciones.cl",
-    "cc": "",
-    "subject": "Asignacion vehicular - Personal",
-    "date": "2025-12-22",
-    "labels": [
-      "UNREAD",
-      "IMPORTANT",
-      "CATEGORY_PERSONAL",
-      "INBOX"
-    ],
-    "body": "",
-    "attachments": [],
-    "saved_attachments": []
-  },
-  {
-    "id": "19b464014643ba17",
-    "id_area": 1,
-    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
-    "from_name": "Notificaciones Gestion digital",
-    "from_email": "gestiondigital@rld-notificaciones.cl",
-    "cc": "",
-    "subject": "Asignacion vehicular - Personal",
-    "date": "2025-12-22",
-    "labels": [
-      "UNREAD",
-      "IMPORTANT",
-      "CATEGORY_PERSONAL",
-      "INBOX"
-    ],
-    "body": "",
-    "attachments": [],
-    "saved_attachments": []
-  },
-  {
-    "id": "19b46400a5f31b0e",
-    "id_area": 1,
-    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
-    "from_name": "Notificaciones Gestion digital",
-    "from_email": "gestiondigital@rld-notificaciones.cl",
-    "cc": "",
-    "subject": "Asignacion vehicular - Personal",
-    "date": "2025-12-22",
-    "labels": [
-      "UNREAD",
-      "IMPORTANT",
-      "CATEGORY_PERSONAL",
-      "INBOX"
-    ],
-    "body": "",
-    "attachments": [],
-    "saved_attachments": []
-  },
-  {
-    "id": "19b463fad077ce6f",
-    "id_area": 1,
-    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
-    "from_name": "Notificaciones Gestion digital",
-    "from_email": "gestiondigital@rld-notificaciones.cl",
-    "cc": "",
-    "subject": "Asignacion vehicular - Personal",
-    "date": "2025-12-22",
-    "labels": [
-      "UNREAD",
-      "IMPORTANT",
-      "CATEGORY_PERSONAL",
-      "INBOX"
-    ],
-    "body": "",
-    "attachments": [],
-    "saved_attachments": []
-  },
-  {
-    "id": "19b38244b258b67c",
-    "id_area": 1,
-    "from": "Notificaciones Gestion digital <gestiondigital@rld-notificaciones.cl>",
-    "from_name": "Notificaciones Gestion digital",
-    "from_email": "gestiondigital@rld-notificaciones.cl",
-    "cc": "",
-    "subject": "Firma de Re induccion",
-    "date": "2025-12-19",
-    "labels": [
-      "UNREAD",
-      "IMPORTANT",
-      "CATEGORY_PERSONAL",
-      "INBOX"
-    ],
-    "body": "",
-    "attachments": [],
-    "saved_attachments": []
-  },
-  {
-    "id": "19b2c64df0140cd5",
-    "id_area": 1,
-    "from": "Recursos Humanos <Personal5@homepymes.cl>",
-    "from_name": "Recursos Humanos",
-    "from_email": "Personal5@homepymes.cl",
-    "cc": "Vanessa Sepulveda <personal@homepymes.cl>",
-    "subject": "LIQUIDACIONES DE SUELDO - NOVIEMBRE 2025",
-    "date": "2025-12-17",
-    "labels": [
-      "UNREAD",
-      "IMPORTANT",
-      "CATEGORY_PERSONAL",
-      "INBOX"
-    ],
-    "body": "Estimado,\r\n\r\nEsperando te encuentres bien, favor subir liquidaciones de cimbra del mes\r\nde Noviembre con el siguiente nombre:\r\n\r\n\"LIQUIDACI\u00d3N NOVIEMBRE 2025\"\r\n\r\n\r\n\r\n-- \r\n----\r\n\u00a1Saludos Cordiales!\r\n",
-    "attachments": [
-      "LIQUIDACIONES DE SUELDO NOVIEMBRE - MINI BODEGAS EL SALTO.pdf",
-      "LIQUIDACIONES DE SUELDO NOVIEMBRE - PORTAL ARENAS.pdf",
-      "LIQUIDACIONES DE SUELDO NOVIEMBRE - POST VENTA.pdf",
-      "LIQUIDACIONES DE SUELDO NOVIEMBRE - ADMINISTRACION.pdf",
-      "LIQUIDACIONES DE SUELDO NOVIEMBRE - DUCTOSCOPIA.pdf",
-      "LIQUIDACIONES DE SUELDO NOVIEMBRE - PARQUE LAS NIEVES.pdf",
-      "LIQUIDACIONES DE SUELDO NOVIEMBRE - LO ERRAZURIZ.pdf",
-      "LIQUIDACIONES DE SUELDO NOVIEMBRE - ECO VALDES II.pdf",
-      "LIQUIDACIONES DE SUELDO NOVIEMBRE - CITY BOX.pdf",
-      "LIQUIDACIONES DE SUELDO NOVIEMBRE - BARLOVENTO.pdf",
-      "LIQUIDACIONES DE SUELDO NOVIEMBRE - AKI KB LAS CONDES.pdf"
-    ],
-    "saved_attachments": [
-      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - MINI BODEGAS EL SALTO.pdf",
-      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - PORTAL ARENAS.pdf",
-      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - POST VENTA.pdf",
-      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - ADMINISTRACION.pdf",
-      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - DUCTOSCOPIA.pdf",
-      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - PARQUE LAS NIEVES.pdf",
-      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - LO ERRAZURIZ.pdf",
-      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - ECO VALDES II.pdf",
-      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - CITY BOX.pdf",
-      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - BARLOVENTO.pdf",
-      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b2c64df0140cd5_LIQUIDACIONES DE SUELDO NOVIEMBRE - AKI KB LAS CONDES.pdf"
-    ]
-  },
-  {
-    "id": "19b28478c2774290",
-    "id_area": 1,
-    "from": "leandro estay <lestay@rld.cl>",
-    "from_name": "leandro estay",
-    "from_email": "lestay@rld.cl",
-    "cc": "",
-    "subject": "Fwd: ENTREGA DE OBSERVACIONES Y DOCUMENTACI\u00d3N ASOCIADA A M\u00d3DULOS Y FORMATOS",
-    "date": "2025-12-16",
-    "labels": [
-      "UNREAD",
-      "IMPORTANT",
-      "CATEGORY_PERSONAL",
-      "INBOX"
-    ],
-    "body": "para revisar\r\n\r\n\r\n---------- Forwarded message ---------\r\nDe: Prevencion . <cpena@grupohb.cl>\r\nDate: mar, 11 nov 2025 a las 13:08\r\nSubject: Fwd: ENTREGA DE OBSERVACIONES Y DOCUMENTACI\u00d3N ASOCIADA A M\u00d3DULOS Y\r\nFORMATOS\r\nTo: leandro estay <lestay@rld.cl>\r\n\r\n\r\nLeandro, env\u00edo lo solicitado.\r\n\r\nFlujo CPHS\r\nReporte flash ( levantamiento modulo accidentes) ( revisar para mejoras)\r\n\r\n\r\n\r\n---------- Forwarded message ---------\r\nDe: Prevencion . <cpena@grupohb.cl>\r\nDate: mi\u00e9, 9 jul 2025 a la(s) 4:11\u202fp.m.\r\nSubject: ENTREGA DE OBSERVACIONES Y DOCUMENTACI\u00d3N ASOCIADA A M\u00d3DULOS Y\r\nFORMATOS\r\nTo: Felipe Alvarez <falvarez@grupohb.cl>\r\nCc: Lisseth Vilchez <personal@homepymes.cl>, Rogelio Alvarez <\r\nralvarez@grupohb.cl>\r\n\r\n\r\nEstimado Felipe:\r\n\r\nJunto con saludar y de acuerdo a lo conversado en la reuni\u00f3n de ayer, envi\u00f3\r\na continuaci\u00f3n las siguientes observaciones y documentos:\r\n\r\n   -\r\n\r\n   Observaciones al m\u00f3dulo de accidentes.\r\n   -\r\n\r\n   Propuesta para el m\u00f3dulo de CPHS, actualizada seg\u00fan el DS N\u00b044/2024.\r\n   -\r\n\r\n   Formato de carta de amonestaci\u00f3n\r\n\r\nAdicionalmente, me encuentro trabajando en la incorporaci\u00f3n de la *tasa de\r\ninvalidez y muerte* dentro del m\u00f3dulo correspondiente, el cual ser\u00e1 enviado\r\na la brevedad.\r\n\r\nQuedo atenta a cualquier consulta o duda.\r\n-Saludos.\r\n",
-    "attachments": [
-      "PLATAFORMA COMITE PARITARIO.pdf",
-      "LEVANTAMIENTO MODULO ACCIDENTES - INTEGRAL.pdf",
-      "FORMATO AMONESTACION.docx"
-    ],
-    "saved_attachments": [
-      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b28478c2774290_PLATAFORMA COMITE PARITARIO.pdf",
-      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b28478c2774290_LEVANTAMIENTO MODULO ACCIDENTES - INTEGRAL.pdf",
-      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19b28478c2774290_FORMATO AMONESTACION.docx"
-    ]
-  },
-  {
     "id": "19b23a2ea0b189c4",
+    "account": "token",
+    "account_email": "myanez@rld.cl",
     "id_area": 1,
     "from": "\"Prevencion .\" <cpena@grupohb.cl>",
     "from_name": "Prevencion .",
@@ -397,6 +26,8 @@
   },
   {
     "id": "19b22a52169556cc",
+    "account": "token",
+    "account_email": "myanez@rld.cl",
     "id_area": 1,
     "from": "Intranet Homepymes <verificacion@rld.cl>",
     "from_name": "Intranet Homepymes",
@@ -413,5 +44,396 @@
     "body": "",
     "attachments": [],
     "saved_attachments": []
+  },
+  {
+    "id": "19b22a508589bb39",
+    "account": "token",
+    "account_email": "myanez@rld.cl",
+    "id_area": 1,
+    "from": "Intranet Homepymes <verificacion@rld.cl>",
+    "from_name": "Intranet Homepymes",
+    "from_email": "verificacion@rld.cl",
+    "cc": "",
+    "subject": "Reuni\u00f3n finalizada.",
+    "date": "2025-12-15",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19b0e7ac895224f2",
+    "account": "token",
+    "account_email": "myanez@rld.cl",
+    "id_area": 1,
+    "from": "Google <no-reply@accounts.google.com>",
+    "from_name": "Google",
+    "from_email": "no-reply@accounts.google.com",
+    "cc": "",
+    "subject": "Alerta de seguridad",
+    "date": "2025-12-11",
+    "labels": [
+      "UNREAD",
+      "CATEGORY_UPDATES",
+      "INBOX"
+    ],
+    "body": "[image: Google]\r\nNuevo inicio de sesi\u00f3n en Windows\r\n\r\n\r\nmyanez@rld.cl\r\nHemos detectado un nuevo inicio de sesi\u00f3n en tu cuenta de Google en un\r\ndispositivo Windows. Si has sido t\u00fa, no es necesario que hagas nada. De lo\r\ncontrario, te ayudaremos a proteger la cuenta.\r\nComprobar actividad\r\n<https://accounts.google.com/AccountChooser?Email=myanez@rld.cl&continue=https://myaccount.google.com/alert/nt/1765474485000?rfn%3D325%26rfnc%3D1%26eid%3D1310121161838215947%26et%3D0>\r\nTambi\u00e9n puedes ver toda la actividad de seguridad en\r\nhttps://myaccount.google.com/notifications\r\nTe hemos enviado este correo electr\u00f3nico para informarte de cambios\r\nimportantes en tu cuenta y en los servicios de Google.\r\n\u00a9 2025 Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA\r\n",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19af00884d73c745",
+    "account": "token",
+    "account_email": "myanez@rld.cl",
+    "id_area": 1,
+    "from": "\"Administraci\u00f3n Grupohb (v\u00eda Hojas de c\u00e1lculo de Google)\" <drive-shares-dm-noreply@google.com>",
+    "from_name": "Administraci\u00f3n Grupohb (v\u00eda Hojas de c\u00e1lculo de Google)",
+    "from_email": "drive-shares-dm-noreply@google.com",
+    "cc": "",
+    "subject": "Hoja de c\u00e1lculo compartida contigo: \"Tarja rendiemientos.xlsx\"",
+    "date": "2025-12-05",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_UPDATES",
+      "INBOX"
+    ],
+    "body": "He compartido un elemento contigo:\r\n\r\nTarja rendiemientos.xlsx\r\nhttps://docs.google.com/spreadsheets/d/1l78khL7M9STJOYt_4QqsnH6jQru7HjFM/edit?usp=sharing&rtpof=true&sd=true&ts=69333560\r\n\r\nNo es un archivo adjunto; est\u00e1 almacenado online. Para abrir este elemento,  \r\nhaz clic en el enlace de arriba.\r\n",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19af0041d7f6de31",
+    "account": "token",
+    "account_email": "myanez@rld.cl",
+    "id_area": 1,
+    "from": "\"Administraci\u00f3n Grupohb (v\u00eda Hojas de c\u00e1lculo de Google)\" <drive-shares-dm-noreply@google.com>",
+    "from_name": "Administraci\u00f3n Grupohb (v\u00eda Hojas de c\u00e1lculo de Google)",
+    "from_email": "drive-shares-dm-noreply@google.com",
+    "cc": "",
+    "subject": "Hoja de c\u00e1lculo compartida contigo: \"Tarja rendiemientos.xlsx\"",
+    "date": "2025-12-05",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_UPDATES",
+      "INBOX"
+    ],
+    "body": "He compartido un elemento contigo:\r\n\r\nTarja rendiemientos.xlsx\r\nhttps://docs.google.com/spreadsheets/d/1l78khL7M9STJOYt_4QqsnH6jQru7HjFM/edit?usp=sharing&rtpof=true&sd=true&ts=69333440\r\n\r\nNo es un archivo adjunto; est\u00e1 almacenado online. Para abrir este elemento,  \r\nhaz clic en el enlace de arriba.\r\n",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19aef19ad688d599",
+    "account": "token",
+    "account_email": "myanez@rld.cl",
+    "id_area": 1,
+    "from": "\"Prevencion (v\u00eda Hojas de c\u00e1lculo de Google)\" <drive-shares-dm-noreply@google.com>",
+    "from_name": "Prevencion (v\u00eda Hojas de c\u00e1lculo de Google)",
+    "from_email": "drive-shares-dm-noreply@google.com",
+    "cc": "",
+    "subject": "Hoja de c\u00e1lculo compartida contigo: \"AVANCE GDE\"",
+    "date": "2025-12-05",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_UPDATES",
+      "INBOX"
+    ],
+    "body": "He compartido un elemento contigo:\r\n\r\nAVANCE GDE\r\nhttps://docs.google.com/spreadsheets/d/10sFQWq2As1kyWnIFKmezvdulrcll2YMz3xSoiGXOT-Y/edit?usp=sharing&ts=6932f83b\r\n\r\nNo es un archivo adjunto; est\u00e1 almacenado online. Para abrir este elemento,  \r\nhaz clic en el enlace de arriba.\r\n",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19aeb1e6eaeb0042",
+    "account": "token",
+    "account_email": "myanez@rld.cl",
+    "id_area": 1,
+    "from": "\"Prevencion .\" <cpena@grupohb.cl>",
+    "from_name": "Prevencion .",
+    "from_email": "cpena@grupohb.cl",
+    "cc": "Rogelio Alvarez <ralvarez@grupohb.cl>",
+    "subject": "Re: Personalizado Prevenci\u00f3n de riesgo:",
+    "date": "2025-12-04",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "Mati junto con saludar, adjunto mejoras de personalizado.\r\n\r\nEstar\u00e9 atenta a cualquier duda.\r\n\r\nSaludos\r\n\r\nEl mar, 2 dic 2025 a la(s) 10:39\u202fa.m., Matias Ya\u00f1ez (myanez@rld.cl)\r\nescribi\u00f3:\r\n\r\n>\r\n>\r\n>\r\n>\r\n> ---------- Forwarded message ---------\r\n> De: Matias Ya\u00f1ez <myanez@rld.cl>\r\n> Date: lun, 1 dic 2025 a las 17:43\r\n> Subject: Personalizado Prevenci\u00f3n de riesgo:\r\n> To: Prevencion RLD <prevencion@rld.cl>, Rogelio Alvarez <\r\n> ralvarez@homepymes.cl>, leandro estay <lestay@rld.cl>\r\n>\r\n>\r\n> Estimados, junto con saludar:\r\n>\r\n> Por medio del presente informo que se ha entregado la primera versi\u00f3n del\r\n> m\u00f3dulo personalizado de Prevenci\u00f3n de Riesgos, adem\u00e1s de la incorporaci\u00f3n\r\n> de los nuevos accesos directos en el dashboard de supervisores.\r\n>\r\n> Ambos m\u00f3dulos se encuentran actualmente en etapa de pruebas, por lo que la\r\n> carga y validaci\u00f3n de la informaci\u00f3n dentro de la plataforma queda a cargo\r\n> de los usuarios designados para esta fase.\r\n>\r\n> Considerar lo siguiente:\r\n>\r\n>    -\r\n>\r\n>    Cualquier modificaci\u00f3n solicitada ser\u00e1 registrada como actualizaci\u00f3n.\r\n>    -\r\n>\r\n>    Los errores detectados ser\u00e1n clasificados y gestionados a la brevedad\r\n>    seg\u00fan la gravedad.\r\n>\r\n> Enlaces:\r\n>\r\n> Prevenci\u00f3n Personalizado:\r\n> https://gestion.gd-e.cl/prevencion_personalizado.php\r\n>\r\n> Accesos Directos (Supervisor):\r\n> https://gestion.gd-e.cl/dashboard_supervisor.php\r\n>\r\n> Quedo atento a cualquier comentario.\r\n>\r\n> Saludos cordiales.\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n",
+    "attachments": [
+      "mejoras personalizado.docx"
+    ],
+    "saved_attachments": [
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19aeb1e6eaeb0042_mejoras personalizado.docx"
+    ]
+  },
+  {
+    "id": "19ae0cde059c3778",
+    "account": "token",
+    "account_email": "myanez@rld.cl",
+    "id_area": 1,
+    "from": "\"Prevencion .\" <cpena@grupohb.cl>",
+    "from_name": "Prevencion .",
+    "from_email": "cpena@grupohb.cl",
+    "cc": "",
+    "subject": "Fwd: GD-E ACCIDENTES",
+    "date": "2025-12-02",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "Mati,\r\n\r\nJunto con saludar envio los links de accidentes para que sean traspasados a\r\nGDE.\r\n\r\n\r\nGracias y saludos cordiales.\r\n\r\n---------- Forwarded message ---------\r\nDe: leandro estay <lestay@rld.cl>\r\nDate: mi\u00e9, 5 nov 2025, 16:15\r\nSubject: GD-E ACCIDENTES\r\nTo: Prevencion . <cpena@grupohb.cl>\r\n\r\n\r\nCamila,\r\n\r\nPor este medio te envio los links correspondientes de accidentes para\r\nprevenci\u00f3n, cuando los revises me comentas si es que este tendr\u00e1\r\nmodificaciones o se encuentra listo para hacer el ingreso en el men\u00fa del\r\nsistema.\r\n\r\n- https://gestion.rld.cl/Accidentes_parametrizacion.php\r\n- https://gestion.rld.cl/Accidentes_ingresos.php\r\n- https://gestion.rld.cl/Accidentes_restriccion.php\r\n- https://gestion.rld.cl/Accidentes_masa.php\r\n- https://gestion.rld.cl/Accidentes_reporte.php\r\n- https://gestion.rld.cl/Accidentes_proyeccion.php\r\n\r\n\r\nSaludos cordiales.\r\n\r\n--\r\n",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19adf4a693bc1c08",
+    "account": "token",
+    "account_email": "myanez@rld.cl",
+    "id_area": 1,
+    "from": "\"Matias Ya\u00f1ez\" <myanez@rld.cl>",
+    "from_name": "Matias Ya\u00f1ez",
+    "from_email": "myanez@rld.cl",
+    "cc": "",
+    "subject": "Fwd: Personalizado Prevenci\u00f3n de riesgo:",
+    "date": "2025-12-02",
+    "labels": [
+      "UNREAD",
+      "SENT"
+    ],
+    "body": "---------- Forwarded message ---------\r\nDe: Matias Ya\u00f1ez <myanez@rld.cl>\r\nDate: lun, 1 dic 2025 a las 17:43\r\nSubject: Personalizado Prevenci\u00f3n de riesgo:\r\nTo: Prevencion RLD <prevencion@rld.cl>, Rogelio Alvarez <\r\nralvarez@homepymes.cl>, leandro estay <lestay@rld.cl>\r\n\r\n\r\nEstimados, junto con saludar:\r\n\r\nPor medio del presente informo que se ha entregado la primera versi\u00f3n del\r\nm\u00f3dulo personalizado de Prevenci\u00f3n de Riesgos, adem\u00e1s de la incorporaci\u00f3n\r\nde los nuevos accesos directos en el dashboard de supervisores.\r\n\r\nAmbos m\u00f3dulos se encuentran actualmente en etapa de pruebas, por lo que la\r\ncarga y validaci\u00f3n de la informaci\u00f3n dentro de la plataforma queda a cargo\r\nde los usuarios designados para esta fase.\r\n\r\nConsiderar lo siguiente:\r\n\r\n   -\r\n\r\n   Cualquier modificaci\u00f3n solicitada ser\u00e1 registrada como actualizaci\u00f3n.\r\n   -\r\n\r\n   Los errores detectados ser\u00e1n clasificados y gestionados a la brevedad\r\n   seg\u00fan la gravedad.\r\n\r\nEnlaces:\r\n\r\nPrevenci\u00f3n Personalizado:\r\nhttps://gestion.gd-e.cl/prevencion_personalizado.php\r\n\r\nAccesos Directos (Supervisor):\r\nhttps://gestion.gd-e.cl/dashboard_supervisor.php\r\n\r\nQuedo atento a cualquier comentario.\r\n\r\nSaludos cordiales.\r\n",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19adba799ef9b745",
+    "account": "token",
+    "account_email": "myanez@rld.cl",
+    "id_area": 1,
+    "from": "\"Matias Ya\u00f1ez\" <myanez@rld.cl>",
+    "from_name": "Matias Ya\u00f1ez",
+    "from_email": "myanez@rld.cl",
+    "cc": "",
+    "subject": "Personalizado Prevenci\u00f3n de riesgo:",
+    "date": "2025-12-01",
+    "labels": [
+      "UNREAD",
+      "SENT"
+    ],
+    "body": "Estimados, junto con saludar:\r\n\r\nPor medio del presente informo que se ha entregado la primera versi\u00f3n del\r\nm\u00f3dulo personalizado de Prevenci\u00f3n de Riesgos, adem\u00e1s de la incorporaci\u00f3n\r\nde los nuevos accesos directos en el dashboard de supervisores.\r\n\r\nAmbos m\u00f3dulos se encuentran actualmente en etapa de pruebas, por lo que la\r\ncarga y validaci\u00f3n de la informaci\u00f3n dentro de la plataforma queda a cargo\r\nde los usuarios designados para esta fase.\r\n\r\nConsiderar lo siguiente:\r\n\r\n   -\r\n\r\n   Cualquier modificaci\u00f3n solicitada ser\u00e1 registrada como actualizaci\u00f3n.\r\n   -\r\n\r\n   Los errores detectados ser\u00e1n clasificados y gestionados a la brevedad\r\n   seg\u00fan la gravedad.\r\n\r\nEnlaces:\r\n\r\nPrevenci\u00f3n Personalizado:\r\nhttps://gestion.gd-e.cl/prevencion_personalizado.php\r\n\r\nAccesos Directos (Supervisor):\r\nhttps://gestion.gd-e.cl/dashboard_supervisor.php\r\n\r\nQuedo atento a cualquier comentario.\r\n\r\nSaludos cordiales.\r\n",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19adb60836964cbb",
+    "account": "token",
+    "account_email": "myanez@rld.cl",
+    "id_area": 1,
+    "from": "Comunicaciones PROPYME <comunicaciones@propymechile.com>",
+    "from_name": "Comunicaciones PROPYME",
+    "from_email": "comunicaciones@propymechile.com",
+    "cc": "",
+    "subject": "Deudas \u00bfQu\u00e9 Hacer, C\u00f3mo Actuar? y Nuevas Exigencias en Salud Mental - Mi\u00e9rcoles Taller Presencial",
+    "date": "2025-12-01",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "\r\n\r\nDeudas \u00bfQu\u00e9 Hacer, C\u00f3mo Actuar? y Nuevas Exigencias en Salud Mental\r\n\r\n \r\n\r\n\r\n <https://docs.google.com/forms/d/e/1FAIpQLScU8za-u0Oj_2y6fLT0NAQ1KrPsKEpHzDnmXmabCDcP5D7iOQ/viewform> MI\u00c9RCOLES TALLER PRESENCIAL EN CORFO - INSCRIPCI\u00d3N AQU\u00cd\r\n\r\n\r\n  <https://bucket.mlcdn.com/a/2790/2790439/images/df895ddf8d2fef2ffa6a77c3554eb21a38951dd9.png> \r\n\r\n \r\n\r\n\r\n\r\nTALLER PRESENCIAL MI\u00c9RCOLES 3 DE DICIEMBRE - 08:50 HRS\r\n\r\n\r\n\u201cSALUD MENTAL LABORAL Y CAMINOS PARA SALIR DE LAS DEUDAS\u201d\r\n\r\n\r\nEDIFICIO CORPORATIVO DE CORFO - MONEDA N\u00b0921 - SANTIAGO CENTRO \r\nSAL\u00d3N AUDITORIO - PISO 2\r\n\r\n \r\n\r\n\r\n <https://docs.google.com/forms/d/e/1FAIpQLScU8za-u0Oj_2y6fLT0NAQ1KrPsKEpHzDnmXmabCDcP5D7iOQ/viewform> \r\n\r\n \r\n\r\n\r\n <https://docs.google.com/forms/d/e/1FAIpQLScU8za-u0Oj_2y6fLT0NAQ1KrPsKEpHzDnmXmabCDcP5D7iOQ/viewform> \r\n\r\n \r\n\r\n\r\n\r\n\"Gesti\u00f3n Preventiva: Cuidando la Salud Mental en tu Empresa\"\r\nPor Eduardo Vergara - Jefe de Prevenci\u00f3n de Riesgos - Gerencia Nacional Pymes y Emprendedores.\r\n\r\nMutual de Seguridad CChC.\r\n\r\n\r\nEn el segmento inicial se Entregar\u00e1 una Gu\u00eda Clara sobre el Nuevo Rol que deben asumir las Empresas frente al riesgo de suicidio en el lugar de Trabajo. Se explicar\u00e1n los Principios de Gesti\u00f3n, Acciones Pr\u00e1cticas de Prevenci\u00f3n y Herramientas Disponibles para promover Entornos Laborales Seguros, saludables y conscientes del Bienestar Mental de sus Equipos.\r\n\r\n\r\n- Principios Generales y Acciones Espec\u00edficas que son base para la Asesor\u00eda T\u00e9cnica.\r\n- Principales Ejes de Gesti\u00f3n de Cumplimiento.\r\n- Acciones de Adaptaci\u00f3n, Considerando Caracter\u00edsticas, Necesidades y Desaf\u00edos.\r\n- Herramientas Mutual de Seguridad para el Manejo de Riesgo de Suicidio en el Contexto Laboral.\r\n\r\n \r\n\r\n\r\n\r\n\"Deudas en tu Empresa: Qu\u00e9 Hacer y Cu\u00e1ndo Actuar\"\r\n\r\nPor Ricardo Ib\u00e1\u00f1ez - Abogado y Fundador de Grupo Defensa y Defensa Deudores.\r\n\r\n\r\nEn el bloque final se detallar\u00e1n los Desaf\u00edos Financieros que han enfrentado las Empresas durante 2025 y se Presentar\u00e1s las Alternativas Legales disponibles para enfrentar Situaciones de Endeudamiento. Se explicar\u00e1n las Opciones que Permiten Salvar el Negocio o realizar un Cierre Ordenado, destacando la importancia de buscar ayuda a tiempo y contar con Asesor\u00eda Especializada para Tomar Decisiones Informadas y Seguras.\r\n\r\n\r\n- Toda Situaci\u00f3n de Endeudamiento tiene Soluci\u00f3n.\r\n- La Importancia de Buscar Ayuda y Soluciones a Tiempo.\r\n- Asesor\u00eda Legal Especializada: C\u00f3mo Hacerse cargo del Problema Econ\u00f3mico del Negocio?\r\n- \u00bfC\u00f3mo acceder a las Soluciones que Ofrece la Ley para resolver su Problema de Deudas?\r\n\r\n \r\n\r\n\r\n <https://drive.google.com/file/d/1cAi6u0AKBDHZSk9RHSvIrwbkC0zG-IVS/view?usp=sharing> \r\n\r\n \r\n\r\n\r\n  <https://bucket.mlcdn.com/a/2790/2790439/images/f07ac049b9a41c207e7fbb124ff1142f53b8f367.png/0dc74d4e6f41a07ff0396b678032e4391c0850b2.png> \r\n\r\nAsistencia Gratuita Previo Registro. Atentamente le saluda el Equipo PROPYME\r\n\r\n \r\n\r\n \r\n\r\n\t\r\n\r\n \r\n\r\n",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19ac0a1ae6680a64",
+    "account": "token",
+    "account_email": "myanez@rld.cl",
+    "id_area": 1,
+    "from": "\"Prevencion .\" <cpena@grupohb.cl>",
+    "from_name": "Prevencion .",
+    "from_email": "cpena@grupohb.cl",
+    "cc": "leandro estay <lestay@rld.cl>, Rogelio Alvarez <ralvarez@homepymes.cl>",
+    "subject": "Re: Avances prevenci\u00f3n de riesgo",
+    "date": "2025-11-26",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "Buenos d\u00edas Matias,\r\n\r\nAcuso recibo del avance, el viernes nos reunimos para revisar lo acordado.\r\n\r\nGracias.\r\n\r\nSaludos\r\n\r\nEl mi\u00e9, 26 nov 2025 a la(s) 11:42\u202fa.m., Matias Ya\u00f1ez (myanez@rld.cl)\r\nescribi\u00f3:\r\n\r\n> *Estimados, junto con saludar:*\r\n>\r\n> De acuerdo con lo solicitado por el \u00e1rea de Prevenci\u00f3n de Riesgos y\r\n> conforme al plan de desarrollo, se han completado las siguientes mejoras en\r\n> los m\u00f3dulos *Charlas Diarias* y *Charlas AST*:\r\n>\r\n>    -\r\n>\r\n>    Ambos m\u00f3dulos ahora comparten el mismo flujo de firma, lo que facilita\r\n>    su comprensi\u00f3n y capacitaci\u00f3n.\r\n>    -\r\n>\r\n>    Se incorpor\u00f3 la opci\u00f3n de filtrar charlas por *personal* y no solo por\r\n>    *relator*, en ambos m\u00f3dulos.\r\n>\r\n> La pr\u00f3xima entrega corresponde al m\u00f3dulo *Personalizado de Prevenci\u00f3n de\r\n> Riesgos*, cuyo desarrollo estar\u00e1 disponible el *viernes 28 de noviembre*.\r\n>\r\n> Saludos cordiales.\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19ac09d1a685ff23",
+    "account": "token",
+    "account_email": "myanez@rld.cl",
+    "id_area": 1,
+    "from": "\"Matias Ya\u00f1ez\" <myanez@rld.cl>",
+    "from_name": "Matias Ya\u00f1ez",
+    "from_email": "myanez@rld.cl",
+    "cc": "",
+    "subject": "Avances prevenci\u00f3n de riesgo",
+    "date": "2025-11-26",
+    "labels": [
+      "UNREAD",
+      "SENT"
+    ],
+    "body": "*Estimados, junto con saludar:*\r\n\r\nDe acuerdo con lo solicitado por el \u00e1rea de Prevenci\u00f3n de Riesgos y\r\nconforme al plan de desarrollo, se han completado las siguientes mejoras en\r\nlos m\u00f3dulos *Charlas Diarias* y *Charlas AST*:\r\n\r\n   -\r\n\r\n   Ambos m\u00f3dulos ahora comparten el mismo flujo de firma, lo que facilita\r\n   su comprensi\u00f3n y capacitaci\u00f3n.\r\n   -\r\n\r\n   Se incorpor\u00f3 la opci\u00f3n de filtrar charlas por *personal* y no solo por\r\n   *relator*, en ambos m\u00f3dulos.\r\n\r\nLa pr\u00f3xima entrega corresponde al m\u00f3dulo *Personalizado de Prevenci\u00f3n de\r\nRiesgos*, cuyo desarrollo estar\u00e1 disponible el *viernes 28 de noviembre*.\r\n\r\nSaludos cordiales.\r\n",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19a96c436730c77c",
+    "account": "token",
+    "account_email": "myanez@rld.cl",
+    "id_area": 1,
+    "from": "leandro estay <lestay@rld.cl>",
+    "from_name": "leandro estay",
+    "from_email": "lestay@rld.cl",
+    "cc": "",
+    "subject": "Fwd: GDE",
+    "date": "2025-11-18",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "---------- Forwarded message ---------\r\nDe: leandro estay <lestay@rld.cl>\r\nDate: mi\u00e9, 12 nov 2025 a las 16:47\r\nSubject: GDE\r\nTo: Administraci\u00f3n Grupohb <administracion@grupohb.cl>, Prevencion . <\r\ncpena@grupohb.cl>\r\nCc: Rogelio Alvarez <ralvarez@grupohb.cl>, Felipe Alvarez <\r\nfalvarez@grupohb.cl>\r\n\r\n\r\nEstimadas,\r\n\r\nAdjunto documento con los \u00edtems vistos ya sean los pendientes, en proceso y\r\nnuevos, estos se comenzaran a poblar con las fechas correspondientes la\r\npr\u00f3xima semana, teniendo en cuenta esto, se actualizar\u00e1 el documento por\r\neste mismo medio.\r\n\r\nSaludos cordiales,\r\n\r\n-- \r\n\r\n\r\n\r\n--\r\n",
+    "attachments": [
+      "Proyeccio\u0301n_GDE.xlsx"
+    ],
+    "saved_attachments": [
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19a96c436730c77c_Proyeccio\u0301n_GDE.xlsx"
+    ]
+  },
+  {
+    "id": "199d0564fa0713d2",
+    "account": "token",
+    "account_email": "myanez@rld.cl",
+    "id_area": 1,
+    "from": "Google <no-reply@accounts.google.com>",
+    "from_name": "Google",
+    "from_email": "no-reply@accounts.google.com",
+    "cc": "",
+    "subject": "Alerta de seguridad",
+    "date": "2025-10-10",
+    "labels": [
+      "UNREAD",
+      "CATEGORY_UPDATES",
+      "INBOX"
+    ],
+    "body": "[image: Google]\r\nNuevo inicio de sesi\u00f3n en Windows\r\n\r\n\r\nmyanez@rld.cl\r\nHemos detectado un nuevo inicio de sesi\u00f3n en tu cuenta de Google en un\r\ndispositivo Windows. Si has sido t\u00fa, no es necesario que hagas nada. De lo\r\ncontrario, te ayudaremos a proteger la cuenta.\r\nComprobar actividad\r\n<https://accounts.google.com/AccountChooser?Email=myanez@rld.cl&continue=https://myaccount.google.com/alert/nt/1760136939000?rfn%3D325%26rfnc%3D1%26eid%3D-1239365858740131194%26et%3D0>\r\nTambi\u00e9n puedes ver toda la actividad de seguridad en\r\nhttps://myaccount.google.com/notifications\r\nTe hemos enviado este correo electr\u00f3nico para informarte de cambios\r\nimportantes en tu cuenta y en los servicios de Google.\r\n\u00a9 2025 Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA\r\n",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "1997286d27cbb245",
+    "account": "token",
+    "account_email": "myanez@rld.cl",
+    "id_area": 1,
+    "from": "\"Administraci\u00f3n Grupohb\" <administracion@grupohb.cl>",
+    "from_name": "Administraci\u00f3n Grupohb",
+    "from_email": "administracion@grupohb.cl",
+    "cc": "",
+    "subject": "MODULO - LOGISTICA",
+    "date": "2025-09-22",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "Matias buenas tardes, adjunto excel para nuevo m\u00f3dulo\r\n\r\nQuedo atenta a cualquier duda\r\n---------------------------\r\n*\u00a1Saludos cordiales!*\r\n",
+    "attachments": [
+      "LOGISTICA.xlsx"
+    ],
+    "saved_attachments": [
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_1997286d27cbb245_LOGISTICA.xlsx"
+    ]
+  },
+  {
+    "id": "19957f5f42c6a2d0",
+    "account": "token",
+    "account_email": "myanez@rld.cl",
+    "id_area": 1,
+    "from": "\"Administraci\u00f3n Grupohb\" <administracion@grupohb.cl>",
+    "from_name": "Administraci\u00f3n Grupohb",
+    "from_email": "administracion@grupohb.cl",
+    "cc": "",
+    "subject": "CALCULO DE LIQUIDACION DE SUELDO",
+    "date": "2025-09-17",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "Matias buenos d\u00edas, adjunto c\u00e1lculo de liquidaciones de sueldo\r\nQuedo atenta a consultas\r\n---------------------------\r\n*\u00a1Saludos cordiales!*\r\n",
+    "attachments": [
+      "FICHA Y LIQUIDACIONES 1^1 MAS.xlsx"
+    ],
+    "saved_attachments": [
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19957f5f42c6a2d0_FICHA Y LIQUIDACIONES 1^1 MAS.xlsx"
+    ]
+  },
+  {
+    "id": "198c537b869a43a8",
+    "account": "token",
+    "account_email": "myanez@rld.cl",
+    "id_area": 1,
+    "from": "Google <no-reply@accounts.google.com>",
+    "from_name": "Google",
+    "from_email": "no-reply@accounts.google.com",
+    "cc": "",
+    "subject": "Alerta de seguridad",
+    "date": "2025-08-20",
+    "labels": [
+      "UNREAD",
+      "CATEGORY_UPDATES",
+      "INBOX"
+    ],
+    "body": "[image: Google]\r\nNuevo inicio de sesi\u00f3n en Xiaomi 14T\r\n\r\n\r\nmyanez@rld.cl\r\nHemos detectado un nuevo inicio de sesi\u00f3n en tu cuenta de Google en un\r\ndispositivo Xiaomi 14T. Si has sido t\u00fa, no es necesario que hagas nada. De\r\nlo contrario, te ayudaremos a proteger la cuenta.\r\nComprobar actividad\r\n<https://accounts.google.com/AccountChooser?Email=myanez@rld.cl&continue=https://myaccount.google.com/alert/nt/1755655418000?rfn%3D325%26rfnc%3D1%26eid%3D-7399780539301523700%26et%3D0>\r\nTambi\u00e9n puedes ver toda la actividad de seguridad en\r\nhttps://myaccount.google.com/notifications\r\nTe hemos enviado este correo electr\u00f3nico para informarte de cambios\r\nimportantes en tu cuenta y en los servicios de Google.\r\n\u00a9 2025 Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA\r\n",
+    "attachments": [],
+    "saved_attachments": []
+  },
+  {
+    "id": "19860f5dd66e3dd7",
+    "account": "token",
+    "account_email": "myanez@rld.cl",
+    "id_area": 1,
+    "from": "\"Administraci\u00f3n Grupohb\" <administracion@grupohb.cl>",
+    "from_name": "Administraci\u00f3n Grupohb",
+    "from_email": "administracion@grupohb.cl",
+    "cc": "",
+    "subject": "DOCUMENTOS IRL",
+    "date": "2025-07-31",
+    "labels": [
+      "UNREAD",
+      "IMPORTANT",
+      "CATEGORY_PERSONAL",
+      "INBOX"
+    ],
+    "body": "Buenos dias, esperando que se encuentren bien\r\nAdjunto 2 tipos de IRL, para las empresas que se ocupan son para 4.\r\n\r\n---------------------------\r\n*\u00a1Saludos cordiales!*\r\n",
+    "attachments": [
+      "KRAKEN IRL - ENFIERRADOR.pdf",
+      "IRL -ARMA HIERRO .pdf"
+    ],
+    "saved_attachments": [
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19860f5dd66e3dd7_KRAKEN IRL - ENFIERRADOR.pdf",
+      "C:\\Users\\Matias\\Desktop\\Proyectos\\agente_correo\\attachments\\prueba_19860f5dd66e3dd7_IRL -ARMA HIERRO .pdf"
+    ]
   }
 ]

@@ -2,6 +2,7 @@ import json
 import logging
 import os
 import re
+from datetime import datetime
 from email.utils import getaddresses, parsedate_to_datetime
 
 from flask import Flask, jsonify, request
@@ -48,15 +49,30 @@ VALUES (?, ?)
 def normalize_date(value):
     if not value:
         return None
-    if DATE_RE.match(value):
-        return value
-    try:
-        dt = parsedate_to_datetime(value)
-    except (TypeError, ValueError):
-        return None
+    if isinstance(value, datetime):
+        dt = value
+    else:
+        text = str(value).strip()
+        if not text:
+            return None
+        if DATE_RE.match(text):
+            try:
+                dt = datetime.strptime(text, "%Y-%m-%d")
+            except ValueError:
+                return None
+        else:
+            try:
+                dt = datetime.fromisoformat(text)
+            except ValueError:
+                try:
+                    dt = parsedate_to_datetime(text)
+                except (TypeError, ValueError):
+                    return None
     if dt is None:
         return None
-    return dt.date().isoformat()
+    if dt.tzinfo is not None:
+        dt = dt.replace(tzinfo=None)
+    return dt.replace(microsecond=0)
 
 
 def extract_items(payload):
@@ -148,18 +164,19 @@ def build_principal_params(item):
     correo_recibido = truncate(item.get("correo_recibido"), 128) or "myanez@gmail.com"
     correo_remitente = truncate(item.get("correo_remitente"), 128) or from_email
 
+    fecha = normalize_date(item.get("date"))
     return (
         None,
         truncate(item.get("subject"), 500),
         labels_to_etiqueta(item.get("labels")),
         truncate(item.get("from_name"), 240),
         id_area,
-        None,
+        fecha,
         item.get("body"),
         correo_remitente,
         correo_recibido,
         1,
-        normalize_date(item.get("date")),
+        fecha,
     )
 
 
